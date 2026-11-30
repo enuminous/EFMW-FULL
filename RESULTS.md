@@ -1,5 +1,7 @@
 # EFMW-EXP-001-v1.0 Confirmatory Result
 
+> **EP-005 reporting correction (2026-11-30):** The statistics below describe historical transcribed-specification execution, not a second independent frozen replication. For current evidence, cite the [frozen reconciliation](https://github.com/enuminous/EFMW-EXP-001/blob/main/CONFIRMATORY_RECONCILIATION.md): +16.5 median paired steps, 6.1506% raw pre-onset EFMW FPR, and a separate environment-specific 1.129× timing observation. The historical 1.117× below is not a universal runtime claim. The old 6.05% and 1.002× figures and RMS-EWMA/CUSUM comparisons are noncanonical. [Network corrigendum](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md).
+
 <!-- ENUMINOUS-LIFECYCLE:START -->
 **Lifecycle review — 2026-10-16: historical EXP-001 result entry point; duplicated layouts.**
 
